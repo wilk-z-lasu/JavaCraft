@@ -1,0 +1,1 @@
+This is the file that descirbes what we did in our second week:
