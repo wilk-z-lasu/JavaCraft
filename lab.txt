@@ -1,0 +1,365 @@
+2026-08-20T14:09:36.557282+01:00 pi0145 sudo: pam_unix(sudo:session): session closed for user root
+2026-08-20T14:09:36.558530+01:00 pi0145 sshd-session[3079]: syslogin_perform_logout: logout() returned an error
+2026-08-20T14:09:36.558864+01:00 pi0145 sshd-session[3087]: Received disconnect from 10.10.0.1 port 35750:11: disconnected by user
+2026-08-20T14:09:36.558910+01:00 pi0145 sshd-session[3087]: Disconnected from user admin 10.10.0.1 port 35750
+2026-08-20T14:09:36.569946+01:00 pi0145 sshd-session[3079]: pam_unix(sshd:session): session closed for user admin
+2026-08-20T14:09:36.574248+01:00 pi0145 systemd-logind[772]: Session 79 logged out. Waiting for processes to exit.
+2026-08-20T14:09:36.574730+01:00 pi0145 systemd-logind[772]: Removed session 79.
+2026-08-20T14:09:36.667429+01:00 pi0145 sshd-session[3471]: Accepted publickey for admin from 10.10.0.1 port 37860 ssh2: ED25519 SHA256:94cIah2bBCQnkIIrpNrBhqSWVUEXOpQe8zqyjymyae8
+2026-08-20T14:09:36.668158+01:00 pi0145 sshd-session[3471]: pam_unix(sshd:session): session opened for user admin(uid=1000) by admin(uid=0)
+2026-08-20T14:09:36.670909+01:00 pi0145 systemd-logind[772]: New session 80 of user admin.
+2026-08-20T14:09:36.699898+01:00 pi0145 sshd-session[3480]: Received disconnect from 10.10.0.1 port 37860:11: disconnected by user
+2026-08-20T14:09:36.699991+01:00 pi0145 sshd-session[3480]: Disconnected from user admin 10.10.0.1 port 37860
+2026-08-20T14:09:36.700126+01:00 pi0145 sshd-session[3471]: pam_unix(sshd:session): session closed for user admin
+2026-08-20T14:09:36.702012+01:00 pi0145 systemd-logind[772]: Session 80 logged out. Waiting for processes to exit.
+2026-08-20T14:09:36.712575+01:00 pi0145 systemd-logind[772]: Removed session 80.
+2026-08-20T14:09:36.827416+01:00 pi0145 sshd-session[3485]: Accepted publickey for admin from 10.10.0.1 port 37868 ssh2: ED25519 SHA256:94cIah2bBCQnkIIrpNrBhqSWVUEXOpQe8zqyjymyae8
+2026-08-20T14:09:36.828106+01:00 pi0145 sshd-session[3485]: pam_unix(sshd:session): session opened for user admin(uid=1000) by admin(uid=0)
+2026-08-20T14:09:36.830823+01:00 pi0145 systemd-logind[772]: New session 81 of user admin.
+2026-08-20T14:09:36.847234+01:00 pi0145 sshd-session[3493]: Received disconnect from 10.10.0.1 port 37868:11: disconnected by user
+2026-08-20T14:09:36.847321+01:00 pi0145 sshd-session[3493]: Disconnected from user admin 10.10.0.1 port 37868
+2026-08-20T14:09:36.847382+01:00 pi0145 sshd-session[3485]: pam_unix(sshd:session): session closed for user admin
+2026-08-20T14:09:36.849262+01:00 pi0145 systemd-logind[772]: Session 81 logged out. Waiting for processes to exit.
+2026-08-20T14:09:36.857147+01:00 pi0145 systemd-logind[772]: Removed session 81.
+2026-08-20T14:09:36.951415+01:00 pi0145 sshd-session[3497]: Accepted publickey for admin from 10.10.0.1 port 37878 ssh2: ED25519 SHA256:94cIah2bBCQnkIIrpNrBhqSWVUEXOpQe8zqyjymyae8
+2026-08-20T14:09:36.952131+01:00 pi0145 sshd-session[3497]: pam_unix(sshd:session): session opened for user admin(uid=1000) by admin(uid=0)
+2026-08-20T14:09:36.954850+01:00 pi0145 systemd-logind[772]: New session 82 of user admin.
+2026-08-20T14:09:36.972946+01:00 pi0145 sshd-session[3505]: Received disconnect from 10.10.0.1 port 37878:11: disconnected by user
+2026-08-20T14:09:36.973043+01:00 pi0145 sshd-session[3505]: Disconnected from user admin 10.10.0.1 port 37878
+2026-08-20T14:09:36.973180+01:00 pi0145 sshd-session[3497]: pam_unix(sshd:session): session closed for user admin
+2026-08-20T14:09:36.975516+01:00 pi0145 systemd-logind[772]: Session 82 logged out. Waiting for processes to exit.
+2026-08-20T14:09:36.984542+01:00 pi0145 systemd-logind[772]: Removed session 82.
+2026-08-20T14:09:37.083354+01:00 pi0145 sshd-session[3515]: Accepted publickey for admin from 10.10.0.1 port 37892 ssh2: ED25519 SHA256:94cIah2bBCQnkIIrpNrBhqSWVUEXOpQe8zqyjymyae8
+2026-08-20T14:09:37.084080+01:00 pi0145 sshd-session[3515]: pam_unix(sshd:session): session opened for user admin(uid=1000) by admin(uid=0)
+2026-08-20T14:09:37.086783+01:00 pi0145 systemd-logind[772]: New session 83 of user admin.
+2026-08-20T14:09:37.114729+01:00 pi0145 sshd-session[3523]: Received disconnect from 10.10.0.1 port 37892:11: disconnected by user
+2026-08-20T14:09:37.114820+01:00 pi0145 sshd-session[3523]: Disconnected from user admin 10.10.0.1 port 37892
+2026-08-20T14:09:37.114977+01:00 pi0145 sshd-session[3515]: pam_unix(sshd:session): session closed for user admin
+2026-08-20T14:09:37.116929+01:00 pi0145 systemd-logind[772]: Session 83 logged out. Waiting for processes to exit.
+2026-08-20T14:09:37.120582+01:00 pi0145 systemd-logind[772]: Removed session 83.
+2026-08-20T14:09:37.219384+01:00 pi0145 sshd-session[3526]: Accepted publickey for admin from 10.10.0.1 port 37900 ssh2: ED25519 SHA256:94cIah2bBCQnkIIrpNrBhqSWVUEXOpQe8zqyjymyae8
+2026-08-20T14:09:37.220105+01:00 pi0145 sshd-session[3526]: pam_unix(sshd:session): session opened for user admin(uid=1000) by admin(uid=0)
+2026-08-20T14:09:37.222849+01:00 pi0145 systemd-logind[772]: New session 84 of user admin.
+2026-08-20T14:09:37.251564+01:00 pi0145 sshd-session[3534]: Received disconnect from 10.10.0.1 port 37900:11: disconnected by user
+2026-08-20T14:09:37.251646+01:00 pi0145 sshd-session[3534]: Disconnected from user admin 10.10.0.1 port 37900
+2026-08-20T14:09:37.251772+01:00 pi0145 sshd-session[3526]: pam_unix(sshd:session): session closed for user admin
+2026-08-20T14:09:37.253988+01:00 pi0145 systemd-logind[772]: Session 84 logged out. Waiting for processes to exit.
+2026-08-20T14:09:37.261063+01:00 pi0145 systemd-logind[772]: Removed session 84.
+2026-08-20T14:09:37.355477+01:00 pi0145 sshd-session[3539]: Accepted publickey for admin from 10.10.0.1 port 32940 ssh2: ED25519 SHA256:94cIah2bBCQnkIIrpNrBhqSWVUEXOpQe8zqyjymyae8
+2026-08-20T14:09:37.356157+01:00 pi0145 sshd-session[3539]: pam_unix(sshd:session): session opened for user admin(uid=1000) by admin(uid=0)
+2026-08-20T14:09:37.358851+01:00 pi0145 systemd-logind[772]: New session 85 of user admin.
+2026-08-20T14:09:37.393633+01:00 pi0145 sudo:    admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-ssfursoribmwwdxwlzlnmnqsfeuyhbaa ; /usr/bin/python3.13 /home/admin/.ansible/tmp/ansible-tmp-1787231376.8499105-716078-67837806097751/AnsiballZ_stat.py'
+2026-08-20T14:09:37.393862+01:00 pi0145 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by admin(uid=1000)
+2026-08-20T14:09:37.664830+01:00 pi0145 sudo: pam_unix(sudo:session): session closed for user root
+2026-08-20T14:09:37.666108+01:00 pi0145 sshd-session[3539]: syslogin_perform_logout: logout() returned an error
+2026-08-20T14:09:37.666481+01:00 pi0145 sshd-session[3547]: Received disconnect from 10.10.0.1 port 32940:11: disconnected by user
+2026-08-20T14:09:37.666536+01:00 pi0145 sshd-session[3547]: Disconnected from user admin 10.10.0.1 port 32940
+2026-08-20T14:09:37.979476+01:00 pi0145 sshd-session[3555]: Accepted publickey for admin from 10.10.0.1 port 32948 ssh2: ED25519 SHA256:94cIah2bBCQnkIIrpNrBhqSWVUEXOpQe8zqyjymyae8
+2026-08-20T14:09:37.980239+01:00 pi0145 sshd-session[3555]: pam_unix(sshd:session): session opened for user admin(uid=1000) by admin(uid=0)
+2026-08-20T14:09:37.983072+01:00 pi0145 systemd-logind[772]: New session 86 of user admin.
+2026-08-20T14:09:40.289275+01:00 pi0145 sshd-session[3539]: pam_unix(sshd:session): session closed for user admin
+2026-08-20T14:09:40.293149+01:00 pi0145 systemd-logind[772]: Session 85 logged out. Waiting for processes to exit.
+2026-08-20T14:09:40.294080+01:00 pi0145 systemd-logind[772]: Removed session 85.
+2026-08-20T14:09:42.075430+01:00 pi0145 sshd-session[3563]: Received disconnect from 10.10.0.1 port 32948:11: disconnected by user
+2026-08-20T14:09:42.075542+01:00 pi0145 sshd-session[3563]: Disconnected from user admin 10.10.0.1 port 32948
+2026-08-20T14:09:42.075823+01:00 pi0145 sshd-session[3555]: pam_unix(sshd:session): session closed for user admin
+2026-08-20T14:09:42.078489+01:00 pi0145 systemd-logind[772]: Session 86 logged out. Waiting for processes to exit.
+2026-08-20T14:09:42.079275+01:00 pi0145 systemd-logind[772]: Removed session 86.
+2026-08-20T14:09:42.171315+01:00 pi0145 sshd-session[3567]: Accepted publickey for admin from 10.10.0.1 port 32962 ssh2: ED25519 SHA256:94cIah2bBCQnkIIrpNrBhqSWVUEXOpQe8zqyjymyae8
+2026-08-20T14:09:42.172086+01:00 pi0145 sshd-session[3567]: pam_unix(sshd:session): session opened for user admin(uid=1000) by admin(uid=0)
+2026-08-20T14:09:42.174823+01:00 pi0145 systemd-logind[772]: New session 87 of user admin.
+2026-08-20T14:09:42.195421+01:00 pi0145 sshd-session[3575]: Received disconnect from 10.10.0.1 port 32962:11: disconnected by user
+2026-08-20T14:09:42.195514+01:00 pi0145 sshd-session[3575]: Disconnected from user admin 10.10.0.1 port 32962
+2026-08-20T14:09:42.195629+01:00 pi0145 sshd-session[3567]: pam_unix(sshd:session): session closed for user admin
+2026-08-20T14:09:42.197894+01:00 pi0145 systemd-logind[772]: Session 87 logged out. Waiting for processes to exit.
+2026-08-20T14:09:42.208538+01:00 pi0145 systemd-logind[772]: Removed session 87.
+2026-08-20T14:09:42.443307+01:00 pi0145 sshd-session[3580]: Accepted publickey for admin from 10.10.0.1 port 32970 ssh2: ED25519 SHA256:94cIah2bBCQnkIIrpNrBhqSWVUEXOpQe8zqyjymyae8
+2026-08-20T14:09:42.444045+01:00 pi0145 sshd-session[3580]: pam_unix(sshd:session): session opened for user admin(uid=1000) by admin(uid=0)
+2026-08-20T14:09:42.446784+01:00 pi0145 systemd-logind[772]: New session 88 of user admin.
+2026-08-20T14:09:42.466600+01:00 pi0145 sshd-session[3588]: Received disconnect from 10.10.0.1 port 32970:11: disconnected by user
+2026-08-20T14:09:42.466684+01:00 pi0145 sshd-session[3588]: Disconnected from user admin 10.10.0.1 port 32970
+2026-08-20T14:09:42.466821+01:00 pi0145 sshd-session[3580]: pam_unix(sshd:session): session closed for user admin
+2026-08-20T14:09:42.468717+01:00 pi0145 systemd-logind[772]: Session 88 logged out. Waiting for processes to exit.
+2026-08-20T14:09:42.472566+01:00 pi0145 systemd-logind[772]: Removed session 88.
+2026-08-20T14:09:42.563318+01:00 pi0145 sshd-session[3591]: Accepted publickey for admin from 10.10.0.1 port 32980 ssh2: ED25519 SHA256:94cIah2bBCQnkIIrpNrBhqSWVUEXOpQe8zqyjymyae8
+2026-08-20T14:09:42.564044+01:00 pi0145 sshd-session[3591]: pam_unix(sshd:session): session opened for user admin(uid=1000) by admin(uid=0)
+2026-08-20T14:09:42.566710+01:00 pi0145 systemd-logind[772]: New session 89 of user admin.
+2026-08-20T14:09:42.595365+01:00 pi0145 sshd-session[3599]: Received disconnect from 10.10.0.1 port 32980:11: disconnected by user
+2026-08-20T14:09:42.595448+01:00 pi0145 sshd-session[3599]: Disconnected from user admin 10.10.0.1 port 32980
+2026-08-20T14:09:42.595582+01:00 pi0145 sshd-session[3591]: pam_unix(sshd:session): session closed for user admin
+2026-08-20T14:09:42.597787+01:00 pi0145 systemd-logind[772]: Session 89 logged out. Waiting for processes to exit.
+2026-08-20T14:09:42.605023+01:00 pi0145 systemd-logind[772]: Removed session 89.
+2026-08-20T14:09:42.695416+01:00 pi0145 sshd-session[3604]: Accepted publickey for admin from 10.10.0.1 port 32988 ssh2: ED25519 SHA256:94cIah2bBCQnkIIrpNrBhqSWVUEXOpQe8zqyjymyae8
+2026-08-20T14:09:42.696128+01:00 pi0145 sshd-session[3604]: pam_unix(sshd:session): session opened for user admin(uid=1000) by admin(uid=0)
+2026-08-20T14:09:42.698812+01:00 pi0145 systemd-logind[772]: New session 90 of user admin.
+2026-08-20T14:09:42.740139+01:00 pi0145 sudo:    admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-jhwoznfhcreoopgbvtxswzsvnsgxurzq ; /usr/bin/python3.13 /home/admin/.ansible/tmp/ansible-tmp-1787231376.8499105-716078-67837806097751/AnsiballZ_copy.py'
+2026-08-20T14:09:42.740352+01:00 pi0145 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by admin(uid=1000)
+2026-08-20T14:09:43.625224+01:00 pi0145 sudo: pam_unix(sudo:session): session closed for user root
+2026-08-20T14:09:43.626534+01:00 pi0145 sshd-session[3604]: syslogin_perform_logout: logout() returned an error
+2026-08-20T14:09:43.626902+01:00 pi0145 sshd-session[3612]: Received disconnect from 10.10.0.1 port 32988:11: disconnected by user
+2026-08-20T14:09:43.626952+01:00 pi0145 sshd-session[3612]: Disconnected from user admin 10.10.0.1 port 32988
+2026-08-20T14:09:43.635169+01:00 pi0145 sshd-session[3604]: pam_unix(sshd:session): session closed for user admin
+2026-08-20T14:09:43.638596+01:00 pi0145 systemd-logind[772]: Session 90 logged out. Waiting for processes to exit.
+2026-08-20T14:09:43.639675+01:00 pi0145 systemd-logind[772]: Removed session 90.
+2026-08-20T14:09:43.735484+01:00 pi0145 sshd-session[3620]: Accepted publickey for admin from 10.10.0.1 port 32998 ssh2: ED25519 SHA256:94cIah2bBCQnkIIrpNrBhqSWVUEXOpQe8zqyjymyae8
+2026-08-20T14:09:43.736196+01:00 pi0145 sshd-session[3620]: pam_unix(sshd:session): session opened for user admin(uid=1000) by admin(uid=0)
+2026-08-20T14:09:43.739020+01:00 pi0145 systemd-logind[772]: New session 91 of user admin.
+2026-08-20T14:09:43.759733+01:00 pi0145 sshd-session[3629]: Received disconnect from 10.10.0.1 port 32998:11: disconnected by user
+2026-08-20T14:09:43.759855+01:00 pi0145 sshd-session[3629]: Disconnected from user admin 10.10.0.1 port 32998
+2026-08-20T14:09:43.759952+01:00 pi0145 sshd-session[3620]: pam_unix(sshd:session): session closed for user admin
+2026-08-20T14:09:43.762147+01:00 pi0145 systemd-logind[772]: Session 91 logged out. Waiting for processes to exit.
+2026-08-20T14:09:43.768531+01:00 pi0145 systemd-logind[772]: Removed session 91.
+2026-08-20T14:09:43.887437+01:00 pi0145 sshd-session[3634]: Accepted publickey for admin from 10.10.0.1 port 33006 ssh2: ED25519 SHA256:94cIah2bBCQnkIIrpNrBhqSWVUEXOpQe8zqyjymyae8
+2026-08-20T14:09:43.888119+01:00 pi0145 sshd-session[3634]: pam_unix(sshd:session): session opened for user admin(uid=1000) by admin(uid=0)
+2026-08-20T14:09:43.890819+01:00 pi0145 systemd-logind[772]: New session 92 of user admin.
+2026-08-20T14:09:43.907266+01:00 pi0145 sshd-session[3642]: Received disconnect from 10.10.0.1 port 33006:11: disconnected by user
+2026-08-20T14:09:43.907351+01:00 pi0145 sshd-session[3642]: Disconnected from user admin 10.10.0.1 port 33006
+2026-08-20T14:09:43.907464+01:00 pi0145 sshd-session[3634]: pam_unix(sshd:session): session closed for user admin
+2026-08-20T14:09:43.909284+01:00 pi0145 systemd-logind[772]: Session 92 logged out. Waiting for processes to exit.
+2026-08-20T14:09:43.920482+01:00 pi0145 systemd-logind[772]: Removed session 92.
+2026-08-20T14:09:44.011334+01:00 pi0145 sshd-session[3646]: Accepted publickey for admin from 10.10.0.1 port 33020 ssh2: ED25519 SHA256:94cIah2bBCQnkIIrpNrBhqSWVUEXOpQe8zqyjymyae8
+2026-08-20T14:09:44.012104+01:00 pi0145 sshd-session[3646]: pam_unix(sshd:session): session opened for user admin(uid=1000) by admin(uid=0)
+2026-08-20T14:09:44.014780+01:00 pi0145 systemd-logind[772]: New session 93 of user admin.
+2026-08-20T14:09:44.040912+01:00 pi0145 sshd-session[3654]: Received disconnect from 10.10.0.1 port 33020:11: disconnected by user
+2026-08-20T14:09:44.040997+01:00 pi0145 sshd-session[3654]: Disconnected from user admin 10.10.0.1 port 33020
+2026-08-20T14:09:44.041143+01:00 pi0145 sshd-session[3646]: pam_unix(sshd:session): session closed for user admin
+2026-08-20T14:09:44.043355+01:00 pi0145 systemd-logind[772]: Session 93 logged out. Waiting for processes to exit.
+2026-08-20T14:09:44.052558+01:00 pi0145 systemd-logind[772]: Removed session 93.
+2026-08-20T14:09:44.151385+01:00 pi0145 sshd-session[3664]: Accepted publickey for admin from 10.10.0.1 port 33036 ssh2: ED25519 SHA256:94cIah2bBCQnkIIrpNrBhqSWVUEXOpQe8zqyjymyae8
+2026-08-20T14:09:44.152129+01:00 pi0145 sshd-session[3664]: pam_unix(sshd:session): session opened for user admin(uid=1000) by admin(uid=0)
+2026-08-20T14:09:44.154801+01:00 pi0145 systemd-logind[772]: New session 94 of user admin.
+2026-08-20T14:09:44.174999+01:00 pi0145 sshd-session[3672]: Received disconnect from 10.10.0.1 port 33036:11: disconnected by user
+2026-08-20T14:09:44.175079+01:00 pi0145 sshd-session[3672]: Disconnected from user admin 10.10.0.1 port 33036
+2026-08-20T14:09:44.175221+01:00 pi0145 sshd-session[3664]: pam_unix(sshd:session): session closed for user admin
+2026-08-20T14:09:44.177466+01:00 pi0145 systemd-logind[772]: Session 94 logged out. Waiting for processes to exit.
+2026-08-20T14:09:44.180542+01:00 pi0145 systemd-logind[772]: Removed session 94.
+2026-08-20T14:09:44.283433+01:00 pi0145 sshd-session[3675]: Accepted publickey for admin from 10.10.0.1 port 33044 ssh2: ED25519 SHA256:94cIah2bBCQnkIIrpNrBhqSWVUEXOpQe8zqyjymyae8
+2026-08-20T14:09:44.284157+01:00 pi0145 sshd-session[3675]: pam_unix(sshd:session): session opened for user admin(uid=1000) by admin(uid=0)
+2026-08-20T14:09:44.286836+01:00 pi0145 systemd-logind[772]: New session 95 of user admin.
+2026-08-20T14:09:44.319578+01:00 pi0145 sshd-session[3683]: Received disconnect from 10.10.0.1 port 33044:11: disconnected by user
+2026-08-20T14:09:44.319658+01:00 pi0145 sshd-session[3683]: Disconnected from user admin 10.10.0.1 port 33044
+2026-08-20T14:09:44.319805+01:00 pi0145 sshd-session[3675]: pam_unix(sshd:session): session closed for user admin
+2026-08-20T14:09:44.322009+01:00 pi0145 systemd-logind[772]: Session 95 logged out. Waiting for processes to exit.
+2026-08-20T14:09:44.331968+01:00 pi0145 systemd-logind[772]: Removed session 95.
+2026-08-20T14:09:44.423449+01:00 pi0145 sshd-session[3688]: Accepted publickey for admin from 10.10.0.1 port 33060 ssh2: ED25519 SHA256:94cIah2bBCQnkIIrpNrBhqSWVUEXOpQe8zqyjymyae8
+2026-08-20T14:09:44.424164+01:00 pi0145 sshd-session[3688]: pam_unix(sshd:session): session opened for user admin(uid=1000) by admin(uid=0)
+2026-08-20T14:09:44.426895+01:00 pi0145 systemd-logind[772]: New session 96 of user admin.
+2026-08-20T14:09:44.474835+01:00 pi0145 sudo:    admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-ithspczuvrhqcesnjzzlshnjeibvjssq ; /usr/bin/python3.13 /home/admin/.ansible/tmp/ansible-tmp-1787231383.9094756-716132-185885886803337/AnsiballZ_apt.py'
+2026-08-20T14:09:44.475052+01:00 pi0145 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by admin(uid=1000)
+2026-08-20T14:10:13.232342+01:00 pi0145 sudo: pam_unix(sudo:session): session closed for user root
+2026-08-20T14:10:13.233714+01:00 pi0145 sshd-session[3688]: syslogin_perform_logout: logout() returned an error
+2026-08-20T14:10:13.234030+01:00 pi0145 sshd-session[3696]: Received disconnect from 10.10.0.1 port 33060:11: disconnected by user
+2026-08-20T14:10:13.234086+01:00 pi0145 sshd-session[3696]: Disconnected from user admin 10.10.0.1 port 33060
+2026-08-20T14:10:13.243631+01:00 pi0145 sshd-session[3688]: pam_unix(sshd:session): session closed for user admin
+2026-08-20T14:10:13.252694+01:00 pi0145 systemd-logind[772]: Session 96 logged out. Waiting for processes to exit.
+2026-08-20T14:10:13.253176+01:00 pi0145 systemd-logind[772]: Removed session 96.
+2026-08-20T14:10:13.347361+01:00 pi0145 sshd-session[4041]: Accepted publickey for admin from 10.10.0.1 port 33862 ssh2: ED25519 SHA256:94cIah2bBCQnkIIrpNrBhqSWVUEXOpQe8zqyjymyae8
+2026-08-20T14:10:13.348126+01:00 pi0145 sshd-session[4041]: pam_unix(sshd:session): session opened for user admin(uid=1000) by admin(uid=0)
+2026-08-20T14:10:13.350858+01:00 pi0145 systemd-logind[772]: New session 97 of user admin.
+2026-08-20T14:10:13.375702+01:00 pi0145 sshd-session[4050]: Received disconnect from 10.10.0.1 port 33862:11: disconnected by user
+2026-08-20T14:10:13.375810+01:00 pi0145 sshd-session[4050]: Disconnected from user admin 10.10.0.1 port 33862
+2026-08-20T14:10:13.375930+01:00 pi0145 sshd-session[4041]: pam_unix(sshd:session): session closed for user admin
+2026-08-20T14:10:13.378177+01:00 pi0145 systemd-logind[772]: Session 97 logged out. Waiting for processes to exit.
+2026-08-20T14:10:13.384513+01:00 pi0145 systemd-logind[772]: Removed session 97.
+2026-08-20T14:10:14.431324+01:00 pi0145 sshd-session[4055]: Accepted publickey for admin from 10.10.0.1 port 33864 ssh2: ED25519 SHA256:94cIah2bBCQnkIIrpNrBhqSWVUEXOpQe8zqyjymyae8
+2026-08-20T14:10:14.432058+01:00 pi0145 sshd-session[4055]: pam_unix(sshd:session): session opened for user admin(uid=1000) by admin(uid=0)
+2026-08-20T14:10:14.434868+01:00 pi0145 systemd-logind[772]: New session 98 of user admin.
+2026-08-20T14:10:14.471226+01:00 pi0145 sshd-session[4063]: Received disconnect from 10.10.0.1 port 33864:11: disconnected by user
+2026-08-20T14:10:14.471311+01:00 pi0145 sshd-session[4063]: Disconnected from user admin 10.10.0.1 port 33864
+2026-08-20T14:10:14.471409+01:00 pi0145 sshd-session[4055]: pam_unix(sshd:session): session closed for user admin
+2026-08-20T14:10:14.473263+01:00 pi0145 systemd-logind[772]: Session 98 logged out. Waiting for processes to exit.
+2026-08-20T14:10:14.481058+01:00 pi0145 systemd-logind[772]: Removed session 98.
+2026-08-20T14:10:14.571366+01:00 pi0145 sshd-session[4067]: Accepted publickey for admin from 10.10.0.1 port 33880 ssh2: ED25519 SHA256:94cIah2bBCQnkIIrpNrBhqSWVUEXOpQe8zqyjymyae8
+2026-08-20T14:10:14.572149+01:00 pi0145 sshd-session[4067]: pam_unix(sshd:session): session opened for user admin(uid=1000) by admin(uid=0)
+2026-08-20T14:10:14.574848+01:00 pi0145 systemd-logind[772]: New session 99 of user admin.
+2026-08-20T14:10:14.613027+01:00 pi0145 sshd-session[4075]: Received disconnect from 10.10.0.1 port 33880:11: disconnected by user
+2026-08-20T14:10:14.613111+01:00 pi0145 sshd-session[4075]: Disconnected from user admin 10.10.0.1 port 33880
+2026-08-20T14:10:14.613254+01:00 pi0145 sshd-session[4067]: pam_unix(sshd:session): session closed for user admin
+2026-08-20T14:10:14.615453+01:00 pi0145 systemd-logind[772]: Session 99 logged out. Waiting for processes to exit.
+2026-08-20T14:10:14.620521+01:00 pi0145 systemd-logind[772]: Removed session 99.
+2026-08-20T14:10:14.863359+01:00 pi0145 sshd-session[4085]: Accepted publickey for admin from 10.10.0.1 port 33888 ssh2: ED25519 SHA256:94cIah2bBCQnkIIrpNrBhqSWVUEXOpQe8zqyjymyae8
+2026-08-20T14:10:14.864117+01:00 pi0145 sshd-session[4085]: pam_unix(sshd:session): session opened for user admin(uid=1000) by admin(uid=0)
+2026-08-20T14:10:14.866830+01:00 pi0145 systemd-logind[772]: New session 100 of user admin.
+2026-08-20T14:10:14.887179+01:00 pi0145 sshd-session[4093]: Received disconnect from 10.10.0.1 port 33888:11: disconnected by user
+2026-08-20T14:10:14.887260+01:00 pi0145 sshd-session[4093]: Disconnected from user admin 10.10.0.1 port 33888
+2026-08-20T14:10:14.887390+01:00 pi0145 sshd-session[4085]: pam_unix(sshd:session): session closed for user admin
+2026-08-20T14:10:14.889616+01:00 pi0145 systemd-logind[772]: Session 100 logged out. Waiting for processes to exit.
+2026-08-20T14:10:14.900976+01:00 pi0145 systemd-logind[772]: Removed session 100.
+2026-08-20T14:10:14.987430+01:00 pi0145 sshd-session[4097]: Accepted publickey for admin from 10.10.0.1 port 33902 ssh2: ED25519 SHA256:94cIah2bBCQnkIIrpNrBhqSWVUEXOpQe8zqyjymyae8
+2026-08-20T14:10:14.988133+01:00 pi0145 sshd-session[4097]: pam_unix(sshd:session): session opened for user admin(uid=1000) by admin(uid=0)
+2026-08-20T14:10:14.990865+01:00 pi0145 systemd-logind[772]: New session 101 of user admin.
+2026-08-20T14:10:15.022520+01:00 pi0145 sshd-session[4105]: Received disconnect from 10.10.0.1 port 33902:11: disconnected by user
+2026-08-20T14:10:15.022651+01:00 pi0145 sshd-session[4105]: Disconnected from user admin 10.10.0.1 port 33902
+2026-08-20T14:10:15.022748+01:00 pi0145 sshd-session[4097]: pam_unix(sshd:session): session closed for user admin
+2026-08-20T14:10:15.025042+01:00 pi0145 systemd-logind[772]: Session 101 logged out. Waiting for processes to exit.
+2026-08-20T14:10:15.028560+01:00 pi0145 systemd-logind[772]: Removed session 101.
+2026-08-20T14:10:15.331360+01:00 pi0145 sshd-session[4108]: Accepted publickey for admin from 10.10.0.1 port 33912 ssh2: ED25519 SHA256:94cIah2bBCQnkIIrpNrBhqSWVUEXOpQe8zqyjymyae8
+2026-08-20T14:10:15.332148+01:00 pi0145 sshd-session[4108]: pam_unix(sshd:session): session opened for user admin(uid=1000) by admin(uid=0)
+2026-08-20T14:10:15.334808+01:00 pi0145 systemd-logind[772]: New session 102 of user admin.
+2026-08-20T14:10:15.354563+01:00 pi0145 sshd-session[4116]: Received disconnect from 10.10.0.1 port 33912:11: disconnected by user
+2026-08-20T14:10:15.354658+01:00 pi0145 sshd-session[4116]: Disconnected from user admin 10.10.0.1 port 33912
+2026-08-20T14:10:15.354794+01:00 pi0145 sshd-session[4108]: pam_unix(sshd:session): session closed for user admin
+2026-08-20T14:10:15.357090+01:00 pi0145 systemd-logind[772]: Session 102 logged out. Waiting for processes to exit.
+2026-08-20T14:10:15.360566+01:00 pi0145 systemd-logind[772]: Removed session 102.
+2026-08-20T14:10:15.459347+01:00 pi0145 sshd-session[4119]: Accepted publickey for admin from 10.10.0.1 port 33920 ssh2: ED25519 SHA256:94cIah2bBCQnkIIrpNrBhqSWVUEXOpQe8zqyjymyae8
+2026-08-20T14:10:15.460056+01:00 pi0145 sshd-session[4119]: pam_unix(sshd:session): session opened for user admin(uid=1000) by admin(uid=0)
+2026-08-20T14:10:15.462926+01:00 pi0145 systemd-logind[772]: New session 103 of user admin.
+2026-08-20T14:10:15.479382+01:00 pi0145 sshd-session[4127]: Received disconnect from 10.10.0.1 port 33920:11: disconnected by user
+2026-08-20T14:10:15.479473+01:00 pi0145 sshd-session[4127]: Disconnected from user admin 10.10.0.1 port 33920
+2026-08-20T14:10:15.479594+01:00 pi0145 sshd-session[4119]: pam_unix(sshd:session): session closed for user admin
+2026-08-20T14:10:15.481822+01:00 pi0145 systemd-logind[772]: Session 103 logged out. Waiting for processes to exit.
+2026-08-20T14:10:15.489038+01:00 pi0145 systemd-logind[772]: Removed session 103.
+2026-08-20T14:10:15.579337+01:00 pi0145 sshd-session[4132]: Accepted publickey for admin from 10.10.0.1 port 33934 ssh2: ED25519 SHA256:94cIah2bBCQnkIIrpNrBhqSWVUEXOpQe8zqyjymyae8
+2026-08-20T14:10:15.580115+01:00 pi0145 sshd-session[4132]: pam_unix(sshd:session): session opened for user admin(uid=1000) by admin(uid=0)
+2026-08-20T14:10:15.582868+01:00 pi0145 systemd-logind[772]: New session 104 of user admin.
+2026-08-20T14:10:21.140327+01:00 pi0145 sudo:    admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-peucmlntlhtnnhzhejbndytjghzpmsjk ; ANSIBLE_ASYNC_DIR=\'~/.ansible_async\' /usr/bin/python3.13 /home/admin/.ansible/tmp/ansible-tmp-1787231414.472683-716238-107851628236305/async_wrapper.py j835619893327 1 /home/admin/.ansible/tmp/ansible-tmp-1787231414.472683-716238-107851628236305/AnsiballZ_command.py _'
+2026-08-20T14:10:21.140573+01:00 pi0145 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by admin(uid=1000)
+2026-08-20T14:10:21.500112+01:00 pi0145 sudo: pam_unix(sudo:session): session closed for user root
+2026-08-20T14:10:21.501842+01:00 pi0145 sshd-session[4132]: syslogin_perform_logout: logout() returned an error
+2026-08-20T14:10:21.502061+01:00 pi0145 sshd-session[4140]: Received disconnect from 10.10.0.1 port 33934:11: disconnected by user
+2026-08-20T14:10:21.502115+01:00 pi0145 sshd-session[4140]: Disconnected from user admin 10.10.0.1 port 33934
+2026-08-20T14:10:21.512989+01:00 pi0145 sshd-session[4132]: pam_unix(sshd:session): session closed for user admin
+2026-08-20T14:10:21.516412+01:00 pi0145 systemd-logind[772]: Session 104 logged out. Waiting for processes to exit.
+2026-08-20T14:10:21.702630+01:00 pi0145 systemd-logind[772]: Creating /run/nologin, blocking further logins...
+2026-08-20T14:10:21.702836+01:00 pi0145 systemd-logind[772]: System is powering down.
+2026-08-20T14:10:27.870885+01:00 pi0145 systemd-logind[634]: New seat seat0.
+2026-08-20T14:10:27.870890+01:00 pi0145 systemd-logind[634]: Watching system buttons on /dev/input/event0 (pwr_button)
+2026-08-20T14:10:27.870893+01:00 pi0145 systemd-logind[634]: Watching system buttons on /dev/input/event1 (vc4-hdmi-0)
+2026-08-20T14:10:27.870895+01:00 pi0145 systemd-logind[634]: Watching system buttons on /dev/input/event3 (vc4-hdmi-1)
+2026-08-20T14:10:29.035687+01:00 pi0145 sshd[827]: Server listening on 0.0.0.0 port 22.
+2026-08-20T14:10:29.035763+01:00 pi0145 sshd[827]: Server listening on :: port 22.
+2026-09-03T10:53:48.657798+01:00 pi0145 systemd-logind[634]: Power key pressed short.
+2026-09-03T10:53:48.657888+01:00 pi0145 systemd-logind[634]: Powering off...
+2026-09-03T10:53:48.657952+01:00 pi0145 systemd-logind[634]: System is powering down.
+2026-09-03T10:54:37.793497+01:00 pi0145 systemd-logind[635]: New seat seat0.
+2026-09-03T10:54:37.793502+01:00 pi0145 systemd-logind[635]: Watching system buttons on /dev/input/event0 (pwr_button)
+2026-09-03T10:54:37.793504+01:00 pi0145 systemd-logind[635]: Watching system buttons on /dev/input/event1 (vc4-hdmi-0)
+2026-09-03T10:54:37.793506+01:00 pi0145 systemd-logind[635]: Watching system buttons on /dev/input/event3 (vc4-hdmi-1)
+2026-09-03T10:54:38.816525+01:00 pi0145 sshd[826]: Server listening on 0.0.0.0 port 22.
+2026-09-03T10:54:38.816603+01:00 pi0145 sshd[826]: Server listening on :: port 22.
+2026-09-03T11:17:01.704662+01:00 pi0145 CRON[957]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-09-03T11:17:01.708692+01:00 pi0145 CRON[957]: pam_unix(cron:session): session closed for user root
+2026-09-03T11:18:08.022864+01:00 pi0145 sshd[826]: Timeout before authentication for connection from 10.1.1.42 to 10.1.1.101, pid = 955
+2026-09-03T11:23:48.539925+01:00 pi0145 sshd[826]: Timeout before authentication for connection from 10.1.1.60 to 10.1.1.101, pid = 965
+2026-09-03T11:29:56.086425+01:00 pi0145 systemd-logind[635]: Power key pressed short.
+2026-09-03T11:29:56.086554+01:00 pi0145 systemd-logind[635]: Powering off...
+2026-09-03T11:29:56.086607+01:00 pi0145 systemd-logind[635]: System is powering down.
+2026-09-03T11:40:02.642773+01:00 pi0145 systemd-logind[634]: New seat seat0.
+2026-09-03T11:40:02.642775+01:00 pi0145 systemd-logind[634]: Watching system buttons on /dev/input/event0 (pwr_button)
+2026-09-03T11:40:02.642777+01:00 pi0145 systemd-logind[634]: Watching system buttons on /dev/input/event1 (vc4-hdmi-0)
+2026-09-03T11:40:02.642779+01:00 pi0145 systemd-logind[634]: Watching system buttons on /dev/input/event3 (vc4-hdmi-1)
+2026-09-03T11:40:03.706042+01:00 pi0145 sshd[826]: Server listening on 0.0.0.0 port 22.
+2026-09-03T11:40:03.706108+01:00 pi0145 sshd[826]: Server listening on :: port 22.
+2026-09-03T11:41:20.536885+01:00 pi0145 sshd-session[857]: pam_unix(sshd:account): expired password for user pi0145 (root enforced)
+2026-09-03T11:41:20.537083+01:00 pi0145 sshd-session[864]: pam_unix(sshd:account): expired password for user pi0145 (root enforced)
+2026-09-03T11:41:20.537120+01:00 pi0145 sshd-session[864]: Accepted password for pi0145 from 10.1.1.42 port 51362 ssh2
+2026-09-03T11:41:20.537142+01:00 pi0145 sshd-session[857]: Accepted password for pi0145 from 10.1.1.137 port 54673 ssh2
+2026-09-03T11:41:20.541415+01:00 pi0145 sshd-session[864]: pam_unix(sshd:session): session opened for user pi0145(uid=1001) by pi0145(uid=0)
+2026-09-03T11:41:20.541461+01:00 pi0145 sshd-session[857]: pam_unix(sshd:session): session opened for user pi0145(uid=1001) by pi0145(uid=0)
+2026-09-03T11:41:20.553581+01:00 pi0145 systemd-logind[634]: New session 1 of user pi0145.
+2026-09-03T11:41:20.587005+01:00 pi0145 systemd-logind[634]: New session 2 of user pi0145.
+2026-09-03T11:41:20.607732+01:00 pi0145 (systemd): pam_unix(systemd-user:account): expired password for user pi0145 (root enforced)
+2026-09-03T11:46:29.294258+01:00 pi0145 sshd[826]: Timeout before authentication for connection from 10.1.1.137 to 10.1.1.101, pid = 893
+2026-09-03T11:48:05.312012+01:00 pi0145 sshd[826]: Timeout before authentication for connection from 10.1.1.60 to 10.1.1.101, pid = 899
+2026-09-03T11:57:53.488587+01:00 pi0145 sshd-session[887]: Read error from remote host 10.1.1.137 port 54673: No route to host
+2026-09-03T11:57:53.489006+01:00 pi0145 sshd-session[857]: pam_unix(sshd:session): session closed for user pi0145
+2026-09-03T11:57:53.492389+01:00 pi0145 systemd-logind[634]: Session 2 logged out. Waiting for processes to exit.
+2026-09-03T11:57:53.492982+01:00 pi0145 systemd-logind[634]: Removed session 2.
+2026-09-03T11:58:52.880616+01:00 pi0145 sshd-session[886]: Read error from remote host 10.1.1.42 port 51362: No route to host
+2026-09-03T11:58:52.881041+01:00 pi0145 sshd-session[864]: pam_unix(sshd:session): session closed for user pi0145
+2026-09-03T11:58:52.882515+01:00 pi0145 sshd-session[864]: syslogin_perform_logout: logout() returned an error
+2026-09-03T11:58:52.890512+01:00 pi0145 passwd[888]: pam_unix(passwd:chauthtok): conversation failed
+2026-09-03T11:58:52.890586+01:00 pi0145 passwd[888]: pam_unix(passwd:chauthtok): password - (old) token not obtained
+2026-09-03T11:58:52.891437+01:00 pi0145 systemd-logind[634]: Session 1 logged out. Waiting for processes to exit.
+2026-09-03T11:58:52.893065+01:00 pi0145 systemd-logind[634]: Removed session 1.
+2026-09-03T11:58:25.731538+01:00 pi0145 systemd-logind[639]: New seat seat0.
+2026-09-03T11:58:25.731541+01:00 pi0145 systemd-logind[639]: Watching system buttons on /dev/input/event0 (pwr_button)
+2026-09-03T11:58:25.731543+01:00 pi0145 systemd-logind[639]: Watching system buttons on /dev/input/event1 (vc4-hdmi-0)
+2026-09-03T11:58:25.731546+01:00 pi0145 systemd-logind[639]: Watching system buttons on /dev/input/event3 (vc4-hdmi-1)
+2026-09-03T11:58:26.729018+01:00 pi0145 sshd[832]: Server listening on 0.0.0.0 port 22.
+2026-09-03T11:58:26.729151+01:00 pi0145 sshd[832]: Server listening on :: port 22.
+2026-09-10T10:22:39.901443+01:00 pi0145 sshd-session[872]: pam_unix(sshd:account): expired password for user pi0145 (root enforced)
+2026-09-10T10:22:39.901574+01:00 pi0145 sshd-session[872]: Accepted password for pi0145 from 10.1.1.137 port 53187 ssh2
+2026-09-10T10:22:39.905777+01:00 pi0145 sshd-session[872]: pam_unix(sshd:session): session opened for user pi0145(uid=1001) by pi0145(uid=0)
+2026-09-10T10:22:39.933800+01:00 pi0145 systemd-logind[639]: New session 1 of user pi0145.
+2026-09-10T10:22:39.954715+01:00 pi0145 (systemd): pam_unix(systemd-user:account): expired password for user pi0145 (root enforced)
+2026-09-10T10:24:07.696537+01:00 pi0145 passwd[887]: pam_unix(passwd:chauthtok): password changed for pi0145
+2026-09-10T10:24:07.696990+01:00 pi0145 sshd-session[872]: syslogin_perform_logout: logout() returned an error
+2026-09-10T10:24:07.711530+01:00 pi0145 sshd-session[886]: Connection reset by user pi0145 10.1.1.137 port 53187
+2026-09-10T10:24:07.711814+01:00 pi0145 sshd-session[872]: pam_unix(sshd:session): session closed for user pi0145
+2026-09-10T10:24:07.714097+01:00 pi0145 systemd-logind[639]: Session 1 logged out. Waiting for processes to exit.
+2026-09-10T10:24:07.714725+01:00 pi0145 systemd-logind[639]: Removed session 1.
+2026-09-10T10:24:12.184654+01:00 pi0145 unix_chkpwd[907]: password check failed for user (pi0145)
+2026-09-10T10:24:12.184919+01:00 pi0145 sshd-session[902]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=10.1.1.60  user=pi0145
+2026-09-10T10:24:14.881681+01:00 pi0145 sshd-session[902]: Failed password for pi0145 from 10.1.1.60 port 55714 ssh2
+2026-09-10T10:24:23.263661+01:00 pi0145 unix_chkpwd[910]: password check failed for user (pi0145)
+2026-09-10T10:24:25.787847+01:00 pi0145 sshd-session[902]: Failed password for pi0145 from 10.1.1.60 port 55714 ssh2
+2026-09-10T10:24:32.921456+01:00 pi0145 sshd-session[902]: Connection closed by authenticating user pi0145 10.1.1.60 port 55714 [preauth]
+2026-09-10T10:24:32.921606+01:00 pi0145 sshd-session[902]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=10.1.1.60  user=pi0145
+2026-09-10T10:24:41.071475+01:00 pi0145 unix_chkpwd[913]: password check failed for user (pi0145)
+2026-09-10T10:24:41.071749+01:00 pi0145 sshd-session[911]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=10.1.1.60  user=pi0145
+2026-09-10T10:24:43.169081+01:00 pi0145 sshd-session[911]: Failed password for pi0145 from 10.1.1.60 port 55722 ssh2
+2026-09-10T10:25:01.616037+01:00 pi0145 unix_chkpwd[916]: password check failed for user (pi0145)
+2026-09-10T10:25:03.006205+01:00 pi0145 sshd-session[911]: Failed password for pi0145 from 10.1.1.60 port 55722 ssh2
+2026-09-10T10:25:08.960126+01:00 pi0145 sshd-session[914]: Accepted password for pi0145 from 10.1.1.42 port 64662 ssh2
+2026-09-10T10:25:08.961134+01:00 pi0145 sshd-session[914]: pam_unix(sshd:session): session opened for user pi0145(uid=1001) by pi0145(uid=0)
+2026-09-10T10:25:08.969726+01:00 pi0145 systemd-logind[639]: New session 2 of user pi0145.
+2026-09-10T10:25:09.006008+01:00 pi0145 (systemd): pam_unix(systemd-user:session): session opened for user pi0145(uid=1001) by pi0145(uid=0)
+2026-09-10T10:25:09.007092+01:00 pi0145 systemd-logind[639]: New session 3 of user pi0145.
+2026-09-10T10:25:13.524782+01:00 pi0145 unix_chkpwd[961]: password check failed for user (pi0145)
+2026-09-10T10:25:15.160334+01:00 pi0145 sshd-session[911]: Failed password for pi0145 from 10.1.1.60 port 55722 ssh2
+2026-09-10T10:25:16.469254+01:00 pi0145 sshd-session[911]: Connection closed by authenticating user pi0145 10.1.1.60 port 55722 [preauth]
+2026-09-10T10:25:16.469502+01:00 pi0145 sshd-session[911]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=10.1.1.60  user=pi0145
+2026-09-10T10:25:44.189563+01:00 pi0145 sshd-session[962]: Accepted password for pi0145 from 10.1.1.60 port 55748 ssh2
+2026-09-10T10:25:44.190621+01:00 pi0145 sshd-session[962]: pam_unix(sshd:session): session opened for user pi0145(uid=1001) by pi0145(uid=0)
+2026-09-10T10:25:44.194017+01:00 pi0145 systemd-logind[639]: New session 4 of user pi0145.
+2026-09-10T10:27:20.253605+01:00 pi0145 sshd-session[1011]: Accepted password for pi0145 from 10.1.1.137 port 64831 ssh2
+2026-09-10T10:27:20.254354+01:00 pi0145 sshd-session[1011]: pam_unix(sshd:session): session opened for user pi0145(uid=1001) by pi0145(uid=0)
+2026-09-10T10:27:20.257092+01:00 pi0145 systemd-logind[639]: New session 5 of user pi0145.
+2026-09-10T10:27:37.466737+01:00 pi0145 sudo:   pi0145 : TTY=pts/2 ; PWD=/home/pi0145 ; USER=root ; COMMAND=/usr/bin/ls
+2026-09-10T10:27:37.466987+01:00 pi0145 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by pi0145(uid=1001)
+2026-09-10T10:27:37.468389+01:00 pi0145 sudo: pam_unix(sudo:session): session closed for user root
+2026-09-10T10:32:38.058580+01:00 pi0145 sudo:   pi0145 : TTY=pts/0 ; PWD=/home ; USER=root ; COMMAND=/usr/bin/dir pi
+2026-09-10T10:32:38.058860+01:00 pi0145 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by pi0145(uid=1001)
+2026-09-10T10:32:38.064649+01:00 pi0145 sudo: pam_unix(sudo:session): session closed for user root
+2026-09-10T10:32:55.732962+01:00 pi0145 sudo:   pi0145 : TTY=pts/0 ; PWD=/home ; USER=root ; COMMAND=/usr/bin/dir pi
+2026-09-10T10:32:55.733261+01:00 pi0145 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by pi0145(uid=1001)
+2026-09-10T10:32:55.735137+01:00 pi0145 sudo: pam_unix(sudo:session): session closed for user root
+2026-09-10T10:37:42.057674+01:00 pi0145 sudo:   pi0145 : TTY=pts/2 ; PWD=/home/pi0145 ; USER=root ; COMMAND=/usr/bin/ls
+2026-09-10T10:37:42.057991+01:00 pi0145 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by pi0145(uid=1001)
+2026-09-10T10:37:42.059813+01:00 pi0145 sudo: pam_unix(sudo:session): session closed for user root
+2026-09-10T10:37:43.907541+01:00 pi0145 sudo:   pi0145 : TTY=pts/1 ; PWD=/home ; USER=root ; COMMAND=/usr/bin/ls
+2026-09-10T10:37:43.907852+01:00 pi0145 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by pi0145(uid=1001)
+2026-09-10T10:37:43.909794+01:00 pi0145 sudo: pam_unix(sudo:session): session closed for user root
+2026-09-10T10:37:56.555396+01:00 pi0145 sudo:   pi0145 : TTY=pts/0 ; PWD=/home ; USER=root ; COMMAND=/usr/bin/ls
+2026-09-10T10:37:56.555702+01:00 pi0145 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by pi0145(uid=1001)
+2026-09-10T10:37:56.557623+01:00 pi0145 sudo: pam_unix(sudo:session): session closed for user root
+2026-09-10T10:38:36.784972+01:00 pi0145 sudo:   pi0145 : TTY=pts/0 ; PWD=/home ; USER=root ; COMMAND=/usr/bin/dir pi
+2026-09-10T10:38:36.785295+01:00 pi0145 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by pi0145(uid=1001)
+2026-09-10T10:38:36.787151+01:00 pi0145 sudo: pam_unix(sudo:session): session closed for user root
+2026-09-10T10:38:39.283431+01:00 pi0145 sudo:   pi0145 : TTY=pts/2 ; PWD=/home ; USER=root ; COMMAND=/usr/bin/bash
+2026-09-10T10:38:39.283744+01:00 pi0145 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by pi0145(uid=1001)
+2026-09-10T10:38:50.644663+01:00 pi0145 sudo:   pi0145 : TTY=pts/0 ; PWD=/home ; USER=root ; COMMAND=/usr/bin/bash
+2026-09-10T10:38:50.644964+01:00 pi0145 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by pi0145(uid=1001)
+2026-09-10T10:39:02.887437+01:00 pi0145 sudo:   pi0145 : TTY=pts/1 ; PWD=/root ; USER=root ; COMMAND=/bin/bash
+2026-09-10T10:39:02.887707+01:00 pi0145 sudo: pam_unix(sudo-i:session): session opened for user root(uid=0) by pi0145(uid=1001)
+2026-09-10T10:43:51.031030+01:00 pi0145 sudo:     root : TTY=pts/5 ; PWD=/home/pi ; USER=root ; COMMAND=/usr/bin/ls
+2026-09-10T10:43:51.031181+01:00 pi0145 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by pi0145(uid=0)
+2026-09-10T10:43:51.033235+01:00 pi0145 sudo: pam_unix(sudo:session): session closed for user root
+2026-09-10T10:43:53.876217+01:00 pi0145 sudo:     root : TTY=pts/5 ; PWD=/home/pi ; USER=root ; COMMAND=/usr/bin/ls
+2026-09-10T10:43:53.876381+01:00 pi0145 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by pi0145(uid=0)
+2026-09-10T10:43:53.878345+01:00 pi0145 sudo: pam_unix(sudo:session): session closed for user root
+2026-09-10T10:43:55.854490+01:00 pi0145 sudo:     root : TTY=pts/5 ; PWD=/home/pi ; USER=root ; COMMAND=/usr/bin/ls
+2026-09-10T10:43:55.854660+01:00 pi0145 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by pi0145(uid=0)
+2026-09-10T10:43:55.856673+01:00 pi0145 sudo: pam_unix(sudo:session): session closed for user root
+2026-09-10T10:46:21.840345+01:00 pi0145 sshd-session[1248]: Accepted password for pi0145 from 10.1.1.137 port 50598 ssh2
+2026-09-10T10:46:21.841318+01:00 pi0145 sshd-session[1248]: pam_unix(sshd:session): session opened for user pi0145(uid=1001) by pi0145(uid=0)
+2026-09-10T10:46:21.845138+01:00 pi0145 systemd-logind[639]: New session 6 of user pi0145.
+2026-09-10T10:46:40.727652+01:00 pi0145 sudo:   pi0145 : TTY=pts/6 ; PWD=/home/pi0145 ; USER=root ; COMMAND=/usr/bin/bash
+2026-09-10T10:46:40.727968+01:00 pi0145 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by pi0145(uid=1001)
+2026-09-10T10:52:58.458385+01:00 pi0145 sshd-session[1413]: Accepted password for pi0145 from 10.1.1.42 port 60284 ssh2
+2026-09-10T10:52:58.459413+01:00 pi0145 sshd-session[1413]: pam_unix(sshd:session): session opened for user pi0145(uid=1001) by pi0145(uid=0)
+2026-09-10T10:52:58.463142+01:00 pi0145 systemd-logind[639]: New session 7 of user pi0145.
+2026-09-10T10:53:32.653595+01:00 pi0145 sudo:   pi0145 : TTY=pts/8 ; PWD=/home ; USER=root ; COMMAND=/usr/bin/bash
+2026-09-10T10:53:32.653895+01:00 pi0145 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by pi0145(uid=1001)
+2026-09-10T10:54:20.730944+01:00 pi0145 sshd[832]: Timeout before authentication for connection from 10.1.1.42 to 10.1.1.101, pid = 1410
