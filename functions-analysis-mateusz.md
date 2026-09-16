@@ -19,18 +19,12 @@ pseudocode:
   bool inventoryContains(int item, int count)
   {
     int itemCount = 0
-    for (each i in inventory)
-    {
-      if (i == item)
-      {
+    FOR(each i in inventory)
+      IF (i == item)
         itemCount = itemCount + 1
-        if(itemCount == count)
-        {
-          return true
-        }
-      }
-    }
-    return false
+        IF(itemCount == count)
+          RETURN true
+    RETURN false
   }
 ```
 
@@ -51,16 +45,12 @@ pseudocode:
 ```cpp (this is not cpp code, but its similar, so formating makes sense)
   void craftStick()
   {
-    if(inventoryContains(WOOD)) 
-    {
+    IF(inventoryContains(WOOD)) 
       removeItemsFromInventory(WOOD, 1)
       addCraftedItem(CRAFTED_STICK)
-      print "Crafted Stick.\n"
-    } 
-    else 
-    {
-      print "Insufficient resources to craft Stick.\n"
-    }
+      PRINT "Crafted Stick.\n"
+    ELSE 
+      PRINT "Insufficient resources to craft Stick.\n"
   }
 ```
 
