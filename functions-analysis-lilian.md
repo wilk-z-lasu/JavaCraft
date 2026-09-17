@@ -93,4 +93,4 @@ public static void displayWorld() {
     }
   }
    ```
-   First the 
+   First the function creates the array that is used to display the actual world, then defines numerical ID's to the different possible blocks, it is divided in three sections. the functions divides using nested loops every red block at the top, all white blocks in the middle, and all blue blocks at the very bottom.
