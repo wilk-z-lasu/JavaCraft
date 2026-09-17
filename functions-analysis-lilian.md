@@ -94,3 +94,56 @@ public static void displayWorld() {
   }
    ```
    First the function creates the array that is used to display the actual world, then defines numerical ID's to the different possible blocks, it is divided in three sections. the functions divides using nested loops every red block at the top, all white blocks in the middle, and all blue blocks at the very bottom.
+
+   ```java
+     private static void lookAround() {
+    System.out.println("You look around and see:");
+    for (int y = Math.max(0, playerY - 1); y <= Math.min(playerY + 1, worldHeight - 1); y++) {
+      for (int x = Math.max(0, playerX - 1); x <= Math.min(playerX + 1, worldWidth - 1); x++) {
+        if (x == playerX && y == playerY) {
+          System.out.print(ANSI_GREEN + "P " + ANSI_RESET);
+        } else {
+          System.out.print(getBlockSymbol(world[x][y]));
+        }
+      }
+      System.out.println();
+    }
+    System.out.println();
+    waitForEnter();
+  }
+   ```
+   This function enables the player to look around and check the position of nearby ores, it first checks the y coordinates and then the x coordinates, thin displayes the player and lastly all surrounding blocks in xy coordinates all around.
+
+   ```java
+     public static void movePlayer(String direction) {
+    switch (direction.toUpperCase()) {
+      case "W":
+      case "UP":
+        if (playerY > 0) {
+          playerY--;
+        }
+        break;
+      case "S":
+      case "DOWN":
+        if (playerY < worldHeight - 1) {
+          playerY++;
+        }
+        break;
+      case "A":
+      case "LEFT":
+        if (playerX > 0) {
+          playerX--;
+        }
+        break;
+      case "D":
+      case "RIGHT":
+        if (playerX < worldWidth - 1) {
+          playerX++;
+        }
+        break;
+      default:
+        break;
+    }
+  }
+   ```
+   This function movePlayer() is used to move the players position, it breaks down all cases, (up down left right), uses wasd as defined previously, and depending on the case it will move the playerX or playerY up the y axis or around on the x axis.
