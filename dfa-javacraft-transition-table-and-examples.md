@@ -12,3 +12,18 @@
 | **q7** | q0   | q7     | q8  | q8  | q7   |
 | **q8** | q9   | q8     | q8  | q8  | q8   |
 | **q9** | q9   | q9     | q9  | q9  | q9   |
+
+# Eplanation
+
+# Examples
+## Valid examples
+- unlock, c, m, w, open
+- s, d, d, unlock, m, c, a, open
+- unlock, m, c, a, a, d, m, w, m, open
+- unlock, d, a, m, c, open, d, d, w, a, s, d
+
+## Invalid examples
+- unlock, open
+- unlock, m, m, open
+- unlock, m, c, a
+- a, m, c, open
