@@ -69,7 +69,7 @@ public class Chat {
                 // that the server has received and processed our "ping".
                 while (true) {
                     var fromServer = inputFromServer.readLine();
-                    if (fromServer == null) return; // We get null if the server disconnects.
+                    if (fromServer == null) continue; // We get null if the server disconnects. //Mateusz's change 
 
                     if (fromServer.equals("+")) {
                         // Aha! The response to our ping! We're done with this round: move
