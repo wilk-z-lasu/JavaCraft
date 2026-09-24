@@ -86,6 +86,7 @@ public class Chat {
                     // 3. If it WASN'T a blank line, send it: it will be interpreted as
                     // a chat message.
                     output.println(messageToSend);
+                    output.flush(); // Mateusz's code
 
                     // Q. What would happen if we DIDN'T take care not to send empty lines?
                     //    Hint: what does our code do if it sees two "ping" responses ("+" lines) in a row?
