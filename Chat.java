@@ -11,6 +11,31 @@ public class Chat {
         }
     }
 
+    public static boolean isRightFormat(String x)
+    {
+        // System.out.println("Checking format of: "+x);
+        if(x.charAt(0)!='@') return false;
+        boolean hasColon=false;
+        for(int i=1;i<x.length();i++)
+        {
+            if(!hasColon && x.charAt(i)==' ') return false;
+            if(x.charAt(i)==':') 
+            {
+                hasColon=true;
+                if(i==x.length()-1) return false;
+                if(x.charAt(i+1)!=' ') return false;
+            }
+        }
+        return true;
+    }
+    public static String getUserMessage(String m)
+    {
+        for(int i=0;i+4<m.length();++i)
+            if(m.charAt(i)=='>' && m.charAt(i+1)=='>' && m.charAt(i+2)=='>')
+                return m.substring(i+4);
+        return "no message";
+    }
+
     public static void chatSession() {
         // A chat session starts by connecting to the server's TCP/IP socket.
         // We also create a new Scanner, to receive chat messages from the local user
@@ -76,8 +101,14 @@ public class Chat {
                         // on to step 2.
                         break;
                     }
+
                     // Some other message from the server: just print it.
-                    System.out.println(fromServer);
+                    // System.out.println("fromServer: " + fromServer);
+                    // System.out.println("User message:" + getUserMessage(fromServer));
+                    if(isRightFormat(getUserMessage(fromServer)))
+                        System.out.println(getUserMessage(fromServer));
+                    // else
+                    //     System.out.println("Message is not in the right format.");
                 }
 
                 // 2. Collect a line of input from the user.
@@ -85,8 +116,13 @@ public class Chat {
                 if (!messageToSend.equals("")) {
                     // 3. If it WASN'T a blank line, send it: it will be interpreted as
                     // a chat message.
-                    output.println(messageToSend);
-                    output.flush(); // Mateusz's code
+                    if(isRightFormat(messageToSend))
+                    {
+                        output.println(messageToSend);
+                        output.flush(); // Mateusz's code
+                    }
+                    else
+                        System.out.println("Message is not in the right format. Please use @username: message");
 
                     // Q. What would happen if we DIDN'T take care not to send empty lines?
                     //    Hint: what does our code do if it sees two "ping" responses ("+" lines) in a row?
