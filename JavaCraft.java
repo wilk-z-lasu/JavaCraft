@@ -1,5 +1,6 @@
-import java.io.*;
 import java.util.*;
+import java.net.*;
+import java.io.*;
 
 public class JavaCraft {
   private static final int AIR = 0;
@@ -166,12 +167,6 @@ public class JavaCraft {
     boolean movementCommandEntered = false;
     boolean openCommandEntered = false;
     while (true) {
-      // System.out.println("unlocked: " + unlockMode);//Mateusz's code
-      // System.out.println("crafting: " + craftingCommandEntered);//Mateusz's code
-      // System.out.println("mining: " + miningCommandEntered);//Mateusz's code
-      // System.out.println("movement: " + movementCommandEntered);//Mateusz's code
-      // System.out.println("open: " + openCommandEntered);//Mateusz's code
-
       clearScreen();
       displayLegend();
       displayWorld();
