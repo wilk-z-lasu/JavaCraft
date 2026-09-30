@@ -1,9 +1,23 @@
 import java.io.*;
+import java.math.BigInteger;
 import java.net.*;
 import java.util.*;
 
 public class Chat {
+
+    static BigInteger x1 = new BigInteger("122986291");//has to be prime, you can check if number is prime by typing: factor [number] in terminal on Linux(Mac in my case)
+    static BigInteger x2 = new BigInteger("128961229");//has to be prime, you can check if number is prime by typing: factor [number] in terminal on Linux(Mac in my case)
+    static BigInteger N = x1.multiply(x2);
+    static BigInteger phi = (x1.subtract(BigInteger.ONE)).multiply(x2.subtract(BigInteger.ONE));
+    static BigInteger e = new BigInteger("51329");//public key, has to be coprime with phi, but i just choose a small prime number for simplicity, you can check if number is prime by typing: factor [number] in terminal on Linux(Mac in my case)
+    static BigInteger d = e.modInverse(phi);//public key, this was suprinsingly easy, why did I design a way to get it using Fermat's little theorem????
+
     public static void main() {
+
+        // String w ="long message for testing wwwwwwwwwwwwwndnadnanjfadkdfjjadfbjfbfkjkabbfbkjfakbjfdbkkbjfbjfbjkbfbfabkjf";
+        // BigInteger x = textToInt(w);
+        // System.out.println("Text to int: " + x);
+        // System.out.println("Int to text: " + intToString(x));
         try {
             chatSession();
         } catch (Throwable t) {
@@ -34,6 +48,34 @@ public class Chat {
             if(m.charAt(i)=='>' && m.charAt(i+1)=='>' && m.charAt(i+2)=='>')
                 return m.substring(i+4);
         return "no message";
+    }
+    public static BigInteger textToInt(String x)
+    {
+        BigInteger ans = new BigInteger("0");
+        for(int i=0;i<x.length();++i)
+        {
+            ans = ans.multiply(BigInteger.valueOf(256));
+            ans = ans.add(BigInteger.valueOf(x.charAt(i)));
+        }
+        return ans;
+    }
+    public static String intToString(BigInteger x)
+    {
+        String ans="";
+        while(x.compareTo(BigInteger.ZERO)>0)
+        {
+            ans = (char)(x.mod(BigInteger.valueOf(256)).intValue()) + ans;
+            x = x.divide(BigInteger.valueOf(256));
+        }
+        return ans;
+    }
+    public static BigInteger encryptMessage(BigInteger x)
+    {
+        return x.modPow(e, N);//again so easy
+    }
+    public static BigInteger decryptMessage(BigInteger x)
+    {
+        return x.modPow(d, N);//again so easy
     }
 
     public static void chatSession() {
