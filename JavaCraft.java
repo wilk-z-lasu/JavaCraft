@@ -1,6 +1,5 @@
-import java.util.*;
-import java.net.*;
 import java.io.*;
+import java.util.*;
 
 public class JavaCraft {
   private static final int AIR = 0;
@@ -230,6 +229,10 @@ public class JavaCraft {
           movementCommandEntered = false;
           openCommandEntered = false;
         }
+      } else if (input.equalsIgnoreCase("chat"))
+      {
+        scanner.nextLine();
+        Chat.main();
       } else {
         System.out.println(ANSI_YELLOW + "Invalid input. Please try again." + ANSI_RESET);
       }

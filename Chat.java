@@ -3,7 +3,7 @@ import java.net.*;
 import java.util.*;
 
 public class Chat {
-    public static void main(String[] args) {
+    public static void main() {
         try {
             chatSession();
         } catch (Throwable t) {
@@ -46,9 +46,9 @@ public class Chat {
         // https://docs.oracle.com/javase/tutorial/essential/exceptions/tryResourceClose.html
         //
         try (
-            final var inputFromUser = new Scanner(System.in);
             final var socket = new Socket("chat.bcs1110.svc.leastfixedpoint.nl", 5999);
         ) {
+            final var inputFromUser = new Scanner(System.in);
             // If control reaches here, the socket exists and is connected. We
             // extract an *input stream*, for reading messages from the server, and
             // an *output stream*, for sending messages to the server.
@@ -113,6 +113,8 @@ public class Chat {
 
                 // 2. Collect a line of input from the user.
                 var messageToSend = inputFromUser.nextLine();
+                if (messageToSend.equalsIgnoreCase("exit")) 
+                    break;
                 if (!messageToSend.equals("")) {
                     // 3. If it WASN'T a blank line, send it: it will be interpreted as
                     // a chat message.
