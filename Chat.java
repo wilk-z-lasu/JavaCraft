@@ -6,20 +6,20 @@ import java.util.*;
 public class Chat {
 
     //My first values
-    static BigInteger x1 = new BigInteger("122986291");//has to be prime, you can check if number is prime by typing: factor [number] in terminal on Linux(Mac in my case)
-    static BigInteger x2 = new BigInteger("128961229");//has to be prime, you can check if number is prime by typing: factor [number] in terminal on Linux(Mac in my case)
-    static BigInteger N = x1.multiply(x2);
-    static BigInteger phi = (x1.subtract(BigInteger.ONE)).multiply(x2.subtract(BigInteger.ONE));
-    static BigInteger e = new BigInteger("51329");//public key, has to be coprime with phi, but i just choose a small prime number for simplicity, you can check if number is prime by typing: factor [number] in terminal on Linux(Mac in my case)
-    static BigInteger d = e.modInverse(phi);//public key, this was suprinsingly easy, why did I design a way to get it using Fermat's little theorem????
-
-    //New values for larger possible message
-    // static BigInteger x1 = new BigInteger("6908783834630751131822155870165697816971509985140284780276782159034143321735101771663042658820545124272432092023773059645773758932753572860897672816479719");//has to be prime, you can check if number is prime by typing: factor [number] in terminal on Linux(Mac in my case)
-    // static BigInteger x2 = new BigInteger("12695438389475040766195768683771355920712322494539006247014812556637283909024070386953697355669376112435370368066393073175888949657148759828479112522352253");//has to be prime, you can check if number is prime by typing: factor [number] in terminal on Linux(Mac in my case)
+    // static BigInteger x1 = new BigInteger("122986291");//has to be prime, you can check if number is prime by typing: factor [number] in terminal on Linux(Mac in my case)
+    // static BigInteger x2 = new BigInteger("128961229");//has to be prime, you can check if number is prime by typing: factor [number] in terminal on Linux(Mac in my case)
     // static BigInteger N = x1.multiply(x2);
     // static BigInteger phi = (x1.subtract(BigInteger.ONE)).multiply(x2.subtract(BigInteger.ONE));
-    // static BigInteger e = new BigInteger("65537");//public key, its public so i chosen widely used one
+    // static BigInteger e = new BigInteger("51329");//public key, has to be coprime with phi, but i just choose a small prime number for simplicity, you can check if number is prime by typing: factor [number] in terminal on Linux(Mac in my case)
     // static BigInteger d = e.modInverse(phi);//public key, this was suprinsingly easy, why did I design a way to get it using Fermat's little theorem????
+
+    //New values for larger possible message
+    static BigInteger x1 = new BigInteger("6908783834630751131822155870165697816971509985140284780276782159034143321735101771663042658820545124272432092023773059645773758932753572860897672816479719");//has to be prime, you can check if number is prime by typing: factor [number] in terminal on Linux(Mac in my case)
+    static BigInteger x2 = new BigInteger("12695438389475040766195768683771355920712322494539006247014812556637283909024070386953697355669376112435370368066393073175888949657148759828479112522352253");//has to be prime, you can check if number is prime by typing: factor [number] in terminal on Linux(Mac in my case)
+    static BigInteger N = x1.multiply(x2);
+    static BigInteger phi = (x1.subtract(BigInteger.ONE)).multiply(x2.subtract(BigInteger.ONE));
+    static BigInteger e = new BigInteger("65537");//public key, its public so i chosen widely used one
+    static BigInteger d = e.modInverse(phi);//public key, this was suprinsingly easy, why did I design a way to get it using Fermat's little theorem????
 
     public static void main() {
         try {
@@ -150,12 +150,24 @@ public class Chat {
 
                     // Some other message from the server: just print it.
                     fromServer = getUserMessage(fromServer);
+                    boolean isNumber = fromServer.length() > 0;
+                    for(int i=0; i<fromServer.length(); i++)
+                    {
+                        if(fromServer.charAt(i) < '0' || fromServer.charAt(i) > '9')
+                            isNumber = false;
+                    }
+                    if(!isNumber)
+                    {
+                        System.out.println("Server response isn't a number");
+                        continue;
+                    }
+
                     // System.out.println("fromServer: " + textToInt(fromServer));
-                    fromServer = intToString(decryptMessage(textToInt(fromServer)));
-                    if(isRightFormat(fromServer))
+                    fromServer = intToString(decryptMessage(new BigInteger(fromServer)));
+                    if(!fromServer.isEmpty() && isRightFormat(fromServer))
                         System.out.println(fromServer);
                     else
-                        System.out.println("Wrong message format received from server: ");
+                        System.out.println("Wrong message format received from server");
                 }
 
                 // 2. Collect a line of input from the user.
@@ -169,7 +181,7 @@ public class Chat {
                     {
                         // System.out.println("fromUser: " + textToInt(messageToSend));
                         // System.out.println("encrypted: " + encryptMessage(textToInt(messageToSend)));
-                        messageToSend = intToString(encryptMessage(textToInt(messageToSend)));
+                        messageToSend = encryptMessage(textToInt(messageToSend)).toString();
                         output.println(messageToSend);
                         output.flush(); // Mateusz's code
                     }
