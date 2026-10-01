@@ -35,7 +35,7 @@ public class Chat {
         if(x.length()<3) return false;
         if(x.charAt(0)!='@') return false;
         boolean hasColon=false;
-        for(int i=2;i+2<x.length();i++)//no empty message, so at least 2 characters after @username:
+        for(int i=2;i+2<x.length();i++)//no empty message and no empty username
         {
             if(!hasColon && x.charAt(i)==' ') return false;
             if(x.charAt(i)==':') 
