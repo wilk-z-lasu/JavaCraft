@@ -16,3 +16,4 @@ so:
 m^(e*d) = m (mod N)
 It allows us to send encrypted message as: m^e (mod N)
 Now simply encrypt the message by rising it to the power d (modulo N), which reults in m^(e*d) which modulo N is m
+Reminder: e is a public key, so anyone can send us messages, but d should be private and used only by the user to decrypt the message
