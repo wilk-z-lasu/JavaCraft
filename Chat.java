@@ -164,9 +164,9 @@ public class Chat {
                         continue;
                     }
 
-                    System.out.println("Message from server[encrypted]: " + fromServer);
+                    // System.out.println("Message from server[encrypted]: " + fromServer);
                     fromServer = intToString(decryptMessage(new BigInteger(fromServer)));
-                    System.out.println("Message from server[decrypted]: " + textToInt(fromServer));
+                    // System.out.println("Message from server[decrypted]: " + textToInt(fromServer));
                     if(!fromServer.isEmpty() && isRightFormat(fromServer))
                         System.out.println(fromServer);
                     else
@@ -182,9 +182,9 @@ public class Chat {
                     // a chat message.
                     if(isRightFormat(messageToSend))
                     {
-                        System.out.println("Message sent to server[before encription]: " + messageToSend);
+                        // System.out.println("Message sent to server[before encription]: " + messageToSend);
                         messageToSend = encryptMessage(textToInt(messageToSend)).toString();
-                        System.out.println("Message sent to server[encrypted]: " + messageToSend);
+                        // System.out.println("Message sent to server[encrypted]: " + messageToSend);
                         output.println(messageToSend);
                         output.flush(); // Mateusz's code
                     }
