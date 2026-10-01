@@ -32,19 +32,21 @@ public class Chat {
     public static boolean isRightFormat(String x)
     {
         // System.out.println("Checking format of: "+x);
+        if(x.length()<3) return false;
         if(x.charAt(0)!='@') return false;
         boolean hasColon=false;
-        for(int i=1;i<x.length();i++)
+        for(int i=2;i+2<x.length();i++)//no empty message, so at least 2 characters after @username:
         {
             if(!hasColon && x.charAt(i)==' ') return false;
             if(x.charAt(i)==':') 
             {
                 hasColon=true;
-                if(i==x.length()-1) return false;
                 if(x.charAt(i+1)!=' ') return false;
             }
+            if(hasColon) break;
         }
-        return true;
+        if(!hasColon) return false;
+        else return true;
     }
     public static String getUserMessage(String m)
     {
