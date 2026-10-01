@@ -34,7 +34,8 @@ public class Chat {
         // System.out.println("Checking format of: "+x);
         if(x.length()<3) return false;
         if(x.charAt(0)!='@') return false;
-        if(x.charAt(1)<'a' || x.charAt(1)>'z') return false;
+        char firstLetter = x.charAt(1);
+        if((firstLetter<'a' || firstLetter>'z') && (firstLetter<'A' || firstLetter>'Z')) return false;
         boolean hasColon=false;
         for(int i=2;i+2<x.length();i++)//no empty message and no empty username
         {
