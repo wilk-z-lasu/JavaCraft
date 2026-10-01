@@ -34,6 +34,7 @@ public class Chat {
         // System.out.println("Checking format of: "+x);
         if(x.length()<3) return false;
         if(x.charAt(0)!='@') return false;
+        if(x.charAt(1)<'a' || x.charAt(1)>'z') return false;
         boolean hasColon=false;
         for(int i=2;i+2<x.length();i++)//no empty message and no empty username
         {
@@ -160,12 +161,13 @@ public class Chat {
                     }
                     if(!isNumber)
                     {
-                        System.out.println("Server response isn't a number");
+                        // System.out.println("Server response isn't a number");
                         continue;
                     }
 
-                    // System.out.println("fromServer: " + textToInt(fromServer));
+                    // System.out.println("Message from server[encrypted]: " + fromServer);
                     fromServer = intToString(decryptMessage(new BigInteger(fromServer)));
+                    // System.out.println("Message from server[decrypted]: " + textToInt(fromServer));
                     if(!fromServer.isEmpty() && isRightFormat(fromServer))
                         System.out.println(fromServer);
                     else
@@ -181,9 +183,9 @@ public class Chat {
                     // a chat message.
                     if(isRightFormat(messageToSend))
                     {
-                        // System.out.println("fromUser: " + textToInt(messageToSend));
-                        // System.out.println("encrypted: " + encryptMessage(textToInt(messageToSend)));
+                        // System.out.println("Message sent to server[before encription]: " + messageToSend);
                         messageToSend = encryptMessage(textToInt(messageToSend)).toString();
+                        // System.out.println("Message sent to server[encrypted]: " + messageToSend);
                         output.println(messageToSend);
                         output.flush(); // Mateusz's code
                     }
