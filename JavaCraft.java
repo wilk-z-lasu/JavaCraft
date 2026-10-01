@@ -16,7 +16,7 @@ public class JavaCraft {
   private static final int CRAFT_WOODEN_PLANKS = 100;
   private static final int CRAFT_STICK = 101;
   private static final int CRAFT_IRON_INGOT = 102;
-  private static final int GRAVEL = 103;
+  private static final int CRAFT_GRAVEL = 103;
   private static final int CRAFTED_WOODEN_PLANKS = 200;
   private static final int CRAFTED_STICK = 201;
   private static final int CRAFTED_IRON_INGOT = 202;
@@ -24,6 +24,7 @@ public class JavaCraft {
   private static final String ANSI_BROWN = "\u001B[33m";
   private static final String ANSI_RESET = "\u001B[0m";
   private static final String ANSI_GREEN = "\u001B[32m";
+  private static final String ANSI_LIGHT_GREEN = "\u001B[92m";
   private static final String ANSI_YELLOW = "\u001B[33m";
   private static final String ANSI_CYAN = "\u001B[36m";
   private static final String ANSI_RED = "\u001B[31m";
@@ -43,7 +44,7 @@ public class JavaCraft {
       "7 - Wooden Planks (Crafted Item)\n" +
       "8 - Stick (Crafted Item) \n" +
       "9 - Iron Ingot (Crafted Item)\n" +
-      "10 - Gravel Blocks";
+      "10 - Gravel (Crafted Item)";
   private static int[][] world;
   private static int worldWidth;
   private static int worldHeight;
@@ -149,7 +150,7 @@ public class JavaCraft {
         blockColor = ANSI_WHITE;
         break;
       case GRASS:
-        blockColor = ANSI_GREEN;
+        blockColor = ANSI_LIGHT_GREEN;
         break;
       case SAND:
         blockColor = ANSI_YELLOW;
@@ -439,12 +440,14 @@ public class JavaCraft {
 
   private static int getCraftedItemFromBlockType(int blockType) {
     switch (blockType) {
-      case 5:
-        return CRAFTED_WOODEN_PLANKS;
-      case 6:
-        return CRAFTED_STICK;
       case 7:
+        return CRAFTED_WOODEN_PLANKS;
+      case 8:
+        return CRAFTED_STICK;
+      case 9:
         return CRAFTED_IRON_INGOT;
+      case CRAFTED_GRAVEL:
+        return 10;
       default:
         return -1;
     }
@@ -455,6 +458,7 @@ public class JavaCraft {
     System.out.println("1. Craft Wooden Planks: 2 Wood");
     System.out.println("2. Craft Stick: 1 Wood");
     System.out.println("3. Craft Iron Ingot: 3 Iron Ore");
+    System.out.println("4. Craft Gravel: 3 Sand");
   }
 
   public static void craftItem(int recipe) {
@@ -467,6 +471,9 @@ public class JavaCraft {
         break;
       case 3:
         craftIronIngot();
+        break;
+      case 4:
+        craftGravel();
         break;
       default:
         System.out.println("Invalid recipe number.");
@@ -501,6 +508,16 @@ public class JavaCraft {
       System.out.println("Crafted Iron Ingot.");
     } else {
       System.out.println("Insufficient resources to craft Iron Ingot.");
+    }
+  }
+
+  public static void craftGravel() {
+    if (inventoryContains(SAND, 3)) {
+      removeItemsFromInventory(SAND, 3);
+      addCraftedItem(CRAFTED_GRAVEL);
+      System.out.println("Crafted Gravel.");
+    } else {
+      System.out.println("Insufficient resources to craft Gravel.");
     }
   }
 
@@ -564,11 +581,11 @@ public class JavaCraft {
         break;
       case SAND:
         System.out.println("You gather sand from the ground.");
-        inventory.add(IRON_ORE);
+        inventory.add(SAND);
         break;
       case GRASS:
         System.out.println("You gather grass from the ground.");
-        inventory.add(IRON_ORE);
+        inventory.add(GRASS);
         break;
       case AIR:
         System.out.println("Nothing to interact with here.");
@@ -631,6 +648,10 @@ public class JavaCraft {
         return "Stone";
       case IRON_ORE:
         return "Iron Ore";
+      case SAND:
+        return "Sand";
+      case GRASS:
+        return "Grass";
       default:
         return "Unknown";
     }
@@ -643,6 +664,8 @@ public class JavaCraft {
     System.out.println(ANSI_GREEN + "\u00A7\u00A7 - Leaves block");
     System.out.println(ANSI_BLUE + "\u2593\u2593 - Stone block");
     System.out.println(ANSI_WHITE + "\u00B0\u00B0- Iron ore block");
+    System.out.println(ANSI_YELLOW + "\u2591\u2591 - Sand block");
+    System.out.println(ANSI_BRIGHT_GREEN + "\"\" - Grass block");
     System.out.println(ANSI_BLUE + "P - Player" + ANSI_RESET);
   }
 
@@ -651,7 +674,7 @@ public class JavaCraft {
     if (inventory.isEmpty()) {
       System.out.println(ANSI_YELLOW + "Empty" + ANSI_RESET);
     } else {
-      int[] blockCounts = new int[5];
+      int[] blockCounts = new int[GRASS + 1];
       for (int i = 0; i < inventory.size(); i++) {
         int block = inventory.get(i);
         blockCounts[block]++;
@@ -687,6 +710,10 @@ public class JavaCraft {
         return ANSI_GRAY;
       case IRON_ORE:
         return ANSI_YELLOW;
+      case SAND:
+        return ANSI_YELLOW;
+      case GRASS:
+        return ANSI_LIGHT_GREEN;
       default:
         return "";
     }
@@ -706,6 +733,8 @@ public class JavaCraft {
         return "Stick";
       case CRAFTED_IRON_INGOT:
         return "Iron Ingot";
+      case CRAFTED_GRAVEL:
+        return "Gravel";
       default:
         return "Unknown";
     }
@@ -717,6 +746,8 @@ public class JavaCraft {
       case CRAFTED_STICK:
       case CRAFTED_IRON_INGOT:
         return ANSI_BROWN;
+      case CRAFTED_GRAVEL:
+        return ANSI_GRAY;
       default:
         return "";
     }
