@@ -665,7 +665,7 @@ public class JavaCraft {
     System.out.println(ANSI_BLUE + "\u2593\u2593 - Stone block");
     System.out.println(ANSI_WHITE + "\u00B0\u00B0- Iron ore block");
     System.out.println(ANSI_YELLOW + "\u2591\u2591 - Sand block");
-    System.out.println(ANSI_BRIGHT_GREEN + "\"\" - Grass block");
+    System.out.println(ANSI_LIGHT_GREEN + "\"\" - Grass block");
     System.out.println(ANSI_BLUE + "P - Player" + ANSI_RESET);
   }
 
