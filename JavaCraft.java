@@ -1,5 +1,6 @@
-import java.io.*;
 import java.util.*;
+import java.net.*;
+import java.io.*;
 
 public class JavaCraft {
   private static final int AIR = 0;
@@ -7,15 +8,19 @@ public class JavaCraft {
   private static final int LEAVES = 2;
   private static final int STONE = 3;
   private static final int IRON_ORE = 4;
+  private static final int SAND = 5;
+  private static final int GRASS = 6;
   private static int NEW_WORLD_WIDTH = 25;
   private static int NEW_WORLD_HEIGHT = 15;
   private static int EMPTY_BLOCK = 0;
   private static final int CRAFT_WOODEN_PLANKS = 100;
   private static final int CRAFT_STICK = 101;
   private static final int CRAFT_IRON_INGOT = 102;
+  private static final int GRAVEL = 103;
   private static final int CRAFTED_WOODEN_PLANKS = 200;
   private static final int CRAFTED_STICK = 201;
   private static final int CRAFTED_IRON_INGOT = 202;
+  private static final int CRAFTED_GRAVEL = 203;
   private static final String ANSI_BROWN = "\u001B[33m";
   private static final String ANSI_RESET = "\u001B[0m";
   private static final String ANSI_GREEN = "\u001B[32m";
@@ -33,9 +38,12 @@ public class JavaCraft {
       "2 - Leaves block\n" +
       "3 - Stone block\n" +
       "4 - Iron ore block\n" +
-      "5 - Wooden Planks (Crafted Item)\n" +
-      "6 - Stick (Crafted Item)\n" +
-      "7 - Iron Ingot (Crafted Item)";
+      "5 - Sand block\n" +
+      "6 - Grass block\n" +
+      "7 - Wooden Planks (Crafted Item)\n" +
+      "8 - Stick (Crafted Item) \n" +
+      "9 - Iron Ingot (Crafted Item)\n" +
+      "10 - Gravel Blocks";
   private static int[][] world;
   private static int worldWidth;
   private static int worldHeight;
@@ -85,14 +93,18 @@ public class JavaCraft {
     for (int y = 0; y < worldHeight; y++) {
       for (int x = 0; x < worldWidth; x++) {
         int randValue = rand.nextInt(100);
-        if (randValue < 20) {
+        if (randValue < 15) {
           world[x][y] = WOOD;
-        } else if (randValue < 35) {
+        } else if (randValue < 30) {
           world[x][y] = LEAVES;
-        } else if (randValue < 50) {
+        } else if (randValue < 40) {
           world[x][y] = STONE;
-        } else if (randValue < 70) {
+        } else if (randValue < 55) {
           world[x][y] = IRON_ORE;
+        } else if (randValue < 70) {
+          world[x][y] = GRASS;
+        } else if (randValue < 80) {
+          world[x][y] = SAND;
         } else {
           world[x][y] = AIR;
         }
@@ -136,6 +148,12 @@ public class JavaCraft {
       case IRON_ORE:
         blockColor = ANSI_WHITE;
         break;
+      case GRASS:
+        blockColor = ANSI_GREEN;
+        break;
+      case SAND:
+        blockColor = ANSI_YELLOW;
+        break;
       default:
         blockColor = ANSI_RESET;
         break;
@@ -153,6 +171,10 @@ public class JavaCraft {
         return '\u2593';
       case IRON_ORE:
         return '\u00B0';
+      case GRASS:
+        return '\u2593';
+      case SAND:
+        return '\u2591';
       default:
         return '-';
     }
@@ -259,7 +281,7 @@ public class JavaCraft {
 
   private static void fillInventory() {
     inventory.clear();
-    for (int blockType = 1; blockType <= 4; blockType++) {
+    for (int blockType = 1; blockType <= 6; blockType++) {
       for (int i = 0; i < INVENTORY_SIZE; i++) {
         inventory.add(blockType);
       }
@@ -374,8 +396,8 @@ public class JavaCraft {
   }
 
   public static void placeBlock(int blockType) {
-    if (blockType >= 0 && blockType <= 7) {
-      if (blockType <= 4) {
+    if (blockType >= 0 && blockType <= 10) {
+      if (blockType <= 6) {
         if (inventory.contains(blockType)) {
           inventory.remove(Integer.valueOf(blockType));
           world[playerX][playerY] = blockType;
@@ -403,11 +425,13 @@ public class JavaCraft {
   private static int getBlockTypeFromCraftedItem(int craftedItem) {
     switch (craftedItem) {
       case CRAFTED_WOODEN_PLANKS:
-        return 5;
-      case CRAFTED_STICK:
-        return 6;
-      case CRAFTED_IRON_INGOT:
         return 7;
+      case CRAFTED_STICK:
+        return 8;
+      case CRAFTED_IRON_INGOT:
+        return 9;
+      case CRAFTED_GRAVEL:
+        return 10;
       default:
         return -1;
     }
@@ -536,6 +560,14 @@ public class JavaCraft {
         break;
       case IRON_ORE:
         System.out.println("You mine iron ore from the ground.");
+        inventory.add(IRON_ORE);
+        break;
+      case SAND:
+        System.out.println("You gather sand from the ground.");
+        inventory.add(IRON_ORE);
+        break;
+      case GRASS:
+        System.out.println("You gather grass from the ground.");
         inventory.add(IRON_ORE);
         break;
       case AIR:
