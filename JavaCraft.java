@@ -173,7 +173,7 @@ public class JavaCraft {
       case IRON_ORE:
         return '\u00B0';
       case GRASS:
-        return '\u2593';
+        return '"';
       case SAND:
         return '\u2591';
       default:
@@ -387,7 +387,11 @@ public class JavaCraft {
   public static void mineBlock() {
     int blockType = world[playerX][playerY];
     if (blockType != AIR) {
-      inventory.add(blockType);
+      if (blockType > GRASS){
+        craftedItems.add(getCraftedItemFromBlockType(blockType));
+      } else{
+        inventory.add(blockType);
+      }
       world[playerX][playerY] = AIR;
       System.out.println("Mined " + getBlockName(blockType) + ".");
     } else {
@@ -446,8 +450,8 @@ public class JavaCraft {
         return CRAFTED_STICK;
       case 9:
         return CRAFTED_IRON_INGOT;
-      case CRAFTED_GRAVEL:
-        return 10;
+      case 10:
+        return CRAFTED_GRAVEL;
       default:
         return -1;
     }
