@@ -20,7 +20,7 @@ This was a group project by three first-year Computer Science students at Maastr
 
 The code is in [`Chat.java`](Chat.java) and uses Java's `BigInteger`.
 
-**This is a learning project, not secure software.** The demo key pair is written directly in the source code, and the RSA has no padding.
+**The private key is public on purpose.** This is a learning project, so the demo key pair, including the private key, is written directly in `Chat.java`. That way anyone can run the code and follow the maths. In real software the private key would be kept secret, and RSA would be used with padding.
 
 ## Run it
 
